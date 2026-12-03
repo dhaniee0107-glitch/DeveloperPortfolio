@@ -1,0 +1,13 @@
+System information | Dhani Singh | Roll No. 48 | 2026-12-03
+
+CPU model: AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+CPU cores: 6
+Memory total: 7.4Gi
+Memory used: 895Mi
+
+Top 3 processes by CPU usage
+    332 journalctl      75.0
+    372 systemd         25.5
+      1 systemd         22.0
+
+Report generated successfully.
