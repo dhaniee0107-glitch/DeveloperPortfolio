@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dhani Singh | Developer Portfolio</title>
+  <meta name="description" content="Dhani Singh, BCA AI and Data Science student at K.R. Mangalam University.">
+  <style>
+    :root { color-scheme: light; --ink: #182720; --muted: #4c5c53; --line: #cbd8ce; --green: #185a42; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7faf7; color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    a { color: var(--green); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: .25rem; }
+    .wrap { width: min(100% - 2.5rem, 64rem); margin: auto; }
+    nav, .skills, .links { display: flex; gap: .75rem 1.25rem; flex-wrap: wrap; }
+    nav { padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+    header { padding: clamp(3rem, 10vw, 7rem) 0 3rem; border-bottom: 1px solid var(--line); }
+    header p { margin: .35rem 0; color: var(--muted); }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.05; font-weight: normal; }
+    h1 { margin: .4rem 0 .8rem; font-size: clamp(3rem, 10vw, 7rem); letter-spacing: -.045em; }
+    h2 { margin: 0 0 1rem; font-size: 2rem; }
+    h3 { margin: 0; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2.5rem 0; }
+    section { min-width: 0; }
+    .skills { list-style: none; padding: 0; gap: .5rem; }
+    .skills li { border: 1px solid var(--line); border-radius: 2rem; padding: .26rem .8rem; }
+    .card { padding: 1.4rem; border: 1px solid var(--line); background: white; border-radius: .65rem; }
+    footer { margin-top: 2.5rem; padding: 1.8rem 0; border-top: 1px solid var(--line); }
+    @media (max-width: 42rem) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav aria-label="Page sections">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <header>
+      <p>BCA · Artificial Intelligence &amp; Data Science</p>
+      <h1>Dhani Singh</h1>
+      <p>K.R. Mangalam University, Gurugram · Batch 2026–29</p>
+    </header>
+    <main>
+      <div class="grid">
+        <section id="about">
+          <h2>About me</h2>
+          <p>I’m a first-semester BCA student interested in using Python to explore data. In my CSE103 labs, I worked with the Linux terminal, wrote Bash scripts and used Git and REST APIs.</p>
+        </section>
+        <section id="skills">
+          <h2>Skills</h2>
+          <ul class="skills"><li>Python</li><li>Linux</li><li>Bash</li><li>Git</li><li>GitHub</li><li>HTML &amp; CSS</li><li>Markdown</li><li>REST APIs</li></ul>
+        </section>
+      </div>
+      <section id="projects">
+        <h2>Projects</h2>
+        <article class="card">
+          <h3>DeveloperPortfolio</h3>
+          <p>My CSE103 capstone brings together a Linux system profile, Bash automation, API data and my learning roadmap.</p>
+          <div class="links"><a href="https://github.com/dhaniee0107-glitch/DeveloperPortfolio">GitHub repository</a><a href="Portfolio/resume.pdf">Résumé (PDF)</a></div>
+        </article>
+      </section>
+    </main>
+    <footer id="contact">
+      <h2>Contact</h2>
+      <div class="links"><a href="https://github.com/dhaniee0107-glitch">GitHub</a><a href="https://www.linkedin.com/in/dhani-singh-b41688436/">LinkedIn</a></div>
+    </footer>
+  </div>
+</body>
+</html>
