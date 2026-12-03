@@ -1,37 +1,64 @@
 # DeveloperPortfolio
 
-I’m Dhani Singh, a first-semester BCA student studying Artificial Intelligence and Data Science at K.R. Mangalam University, Gurugram. For my CSE103 capstone, I profiled a Linux workstation, wrote two Bash utilities, and used a public API to inspect my own GitHub account.
+**Dhani Singh** · BCA in Artificial Intelligence & Data Science · K.R. Mangalam University, Gurugram<br/>
+CSE103 — Computer Science Fundamentals & Career Pathways · Semester 1 · Section C · Roll 48
 
-[Read the capstone report (PDF)](Portfolio/CSE103_Capstone_Report.pdf) · [Visit my portfolio website](https://dhaniee0107-glitch.github.io/DeveloperPortfolio/) · [View my résumé (PDF)](Portfolio/resume.pdf)
+[Capstone report (PDF)](Portfolio/CSE103_Capstone_Report.pdf) · [Live portfolio](https://dhaniee0107-glitch.github.io/DeveloperPortfolio/) · [Technical résumé (PDF)](Portfolio/resume.pdf)
 
-## Explore the four questions
+For this capstone, I documented the resources available to my Ubuntu workstation, automated project backups and analysed public API responses. The fourth part connects that work to my career portfolio and semester-wise learning plan.
 
-| Question | What I built | Evidence |
-|---|---|---|
-| **Q1 · Linux and binary numbers** | Profiled an Ubuntu WSL 2 workstation and worked through decimal-to-binary and binary-to-decimal conversions. | [System profile and worked conversions](Linux/system_profile.md) · [Four terminal command outputs](Linux/commands_output.txt) |
-| **Q2 · Bash automation** | Wrote a [system reporter](ShellScripts/sysinfo.sh) and a [folder backup utility](ShellScripts/backup.sh) that timestamps the archive and logs its size. | [System report](ShellScripts/sysinfo_output.txt) · [Backup transcript](ShellScripts/backup_output.txt) · [Backup screenshot](Screenshots/backup_demo.png) |
-| **Q3 · GitHub and REST APIs** | Fetched my [GitHub profile](API/github_profile.json) and [100 sample posts](API/sample_posts.json), then inspected the JSON with jq and Python. | [API findings](API/api_summary.md) · [Observed results](API/observed_output.txt) · [Repeat the requests](API/README.md) |
-| **Q4 · Career portfolio** | Published this [HTML portfolio](index.html), prepared my résumé and mapped out a path towards data science. | [Learning roadmap](Portfolio/learning_roadmap.md) · [Profile screenshots](Screenshots/README.md) |
+## Guide to the submission
 
-## Run the demonstration
+| Assignment | Work completed | Files to review |
+| --- | --- | --- |
+| **Q1 · Linux and binary representation** | Profiled the CPU, memory, storage and kernel under WSL 2. Converted 75 to binary by repeated division and 110101 to decimal using positional weights. | [System profile and worked conversions](Linux/system_profile.md) · [Command transcript](Linux/commands_output.txt) |
+| **Q2 · Shell scripting** | Built a system reporter that ranks the three most CPU-intensive processes and a backup script that creates a timestamped archive and records its size. | [System reporter](ShellScripts/sysinfo.sh) · [Backup script](ShellScripts/backup.sh) · [Backup demonstration](Screenshots/backup_demo.png) |
+| **Q3 · Git and REST APIs** | Retrieved a GitHub user profile and a collection of JSONPlaceholder posts. Used jq and Python to inspect the saved responses and documented successful and missing-resource requests. | [GitHub JSON](API/github_profile.json) · [Posts JSON](API/sample_posts.json) · [API findings](API/api_summary.md) · [Python reader](API/read_api.py) |
+| **Q4 · Career portfolio** | Published a GitHub Pages website, prepared a one-page technical résumé and set learning milestones for a data science specialization. | [Website source](index.html) · [Learning roadmap](Portfolio/learning_roadmap.md) · [Profile evidence](Screenshots/README.md) |
 
-From Ubuntu or WSL, clone the repository and run the following commands. The scripts use Bash and standard Linux utilities. The API examples use Python 3 and jq.
+## Reproduce the technical work
+
+The recorded runs used Ubuntu 26.04.1 LTS under WSL 2. Use a Linux terminal with Git, Bash, standard GNU utilities, Python 3 and jq. Repeating the live API requests also requires curl and internet access.
 
 ```bash
 git clone https://github.com/dhaniee0107-glitch/DeveloperPortfolio.git
 cd DeveloperPortfolio
-./ShellScripts/sysinfo.sh
-./ShellScripts/backup.sh "$PWD"
-tail -1 ~/DeveloperPortfolio_Backups/backup.log
-python3 API/read_api.py
-jq length API/sample_posts.json
-git log --oneline
 ```
 
-The backup command writes a compressed archive to `~/DeveloperPortfolio_Backups/`. The Python reader uses the saved JSON files, so it can run offline.
+### Inspect the workstation
 
-## Profiles and screenshots
+```bash
+./ShellScripts/sysinfo.sh
+```
 
-- **GitHub** · [Profile](https://github.com/dhaniee0107-glitch) · [Bio and skills](Screenshots/github_profile.png) · [DeveloperPortfolio repository card](Screenshots/github_profile_2.png)
-- **LinkedIn** · [Profile](https://www.linkedin.com/in/dhani-singh-b41688436/) · [Profile header](Screenshots/linkedin_profile.png)
-- **Earlier lab** · [Process monitoring in Windows Task Manager](Screenshots/lab1_task_manager.png)
+The saved run detected a six-core AMD Ryzen 7 7445HS and 7.4 GiB of total memory in the Linux environment. Memory usage and the process ranking are measured at runtime. The system profile distinguishes the host SSD from the virtual disk visible to Ubuntu. [Saved system report](ShellScripts/sysinfo_output.txt) · [Hardware inspection commands](Linux/README.md)
+
+### Create and inspect a backup
+
+```bash
+./ShellScripts/backup.sh "$PWD"
+backup_dir="$HOME/DeveloperPortfolio_Backups"
+tail -n 1 "$backup_dir/backup.log"
+```
+
+A successful run prints the archive filename and its size in bytes. The archive is written outside the project under `~/DeveloperPortfolio_Backups/` and excludes Git metadata. To inspect it, pass the printed filename to `tar -tzf` in that directory. The script also reports a usage error for a missing argument and an error for a nonexistent folder. [Saved archive and log verification](ShellScripts/backup_output.txt)
+
+### Inspect the API responses
+
+```bash
+jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}' API/github_profile.json
+jq length API/sample_posts.json
+python3 API/read_api.py
+```
+
+The posts file contains **100 entries**. In the captured GitHub response, the display name was `null`, the public repository count was **8**, and the follower count was **2**. These are values from the saved response. To compare them with current values, follow the live request example, which writes fresh downloads to a temporary directory. [Live request commands](API/README.md) · [Recorded HTTP and jq output](API/observed_output.txt)
+
+The project history is available with `git log --oneline`. Individual commits record the system documentation, executable scripts, API data, career materials and report.
+
+## Career direction and profiles
+
+My next milestone is to implement five data structures and work towards the HackerRank Python (Basic) certification by the end of Semester 2. I then plan to use pandas, NumPy and scikit-learn in a Student Marks Predictor project.
+
+- **GitHub** · [Public profile](https://github.com/dhaniee0107-glitch) · [Bio and skills table](Screenshots/github_profile.png) · [DeveloperPortfolio repository card](Screenshots/github_profile_2.png)
+- **LinkedIn** · [Public profile](https://www.linkedin.com/in/dhani-singh-b41688436/) · [Profile header](Screenshots/linkedin_profile.png)
+- **Earlier lab evidence** · [Windows Task Manager process observation](Screenshots/lab1_task_manager.png)
