@@ -1,36 +1,27 @@
-# Beginner Developer Ecosystem Portfolio
+# DeveloperPortfolio
 
-## About Me
-Hello! My name is Dhani Singh.
+CSE103 Beginner Developer Ecosystem Portfolio by **Dhani Singh**, first-semester BCA (AI & Data Science), K.R. Mangalam University.
 
-I am a BCA Artificial Intelligence and Data Science student at K.R. Mangalam University.
+| Question | Work and evidence |
+|---|---|
+| 1. Linux and binary representation | [System profile and conversions](Linux/system_profile.md) · [Linux command transcript](Linux/commands_output.txt) |
+| 2. Bash automation | [System report script](ShellScripts/sysinfo.sh) · [System report output](ShellScripts/sysinfo_output.txt) · [Backup script](ShellScripts/backup.sh) · [Archive and log verification](ShellScripts/backup_output.txt) |
+| 3. GitHub and APIs | [API summary](API/api_summary.md) · [GitHub response](API/github_profile.json) · [Sample posts](API/sample_posts.json) · [Observed output](API/observed_output.txt) · [Python reader](API/read_api.py) |
+| 4. Career portfolio | [Résumé](Portfolio/resume.pdf) · [Learning roadmap](Portfolio/learning_roadmap.md) · [Portfolio website source](index.html) |
 
-This repository contains my semester work and practical learning from four labs.
+## Live demonstration
 
-## Repository Contents
+From a Linux clone with Bash, standard GNU utilities, curl, jq and Python 3:
 
-### Q1 – Linux (CO1)
-Linux commands and system documentation.
+```bash
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh "$PWD"
+jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}' API/github_profile.json
+jq length API/sample_posts.json
+python3 API/read_api.py
+git log --oneline
+```
 
-### Q2 – ShellScripts (CO2)
-Bash automation scripts and their outputs.
+The backup script writes archives and a log to `~/DeveloperPortfolio_Backups/`. It excludes Git metadata.
 
-### Q3 – API (CO3)
-API interaction, JSON responses and Python scripts.
-
-### Q4 – Portfolio (CO4)
-Professional resume, LinkedIn profile, GitHub profile and learning roadmap.
-
-## Skills Learned
-- Linux Commands
-- Bash Scripting
-- Git and GitHub
-- Python Programming
-- API Interaction
-- Markdown Documentation
-
-## GitHub Profile
-https://github.com/dhaniee0107-glitch
-
-## Conclusion
-This project demonstrates my practical skills and learning throughout the semester.# DeveloperPortfolio
+[GitHub profile](https://github.com/dhaniee0107-glitch) · [LinkedIn profile](https://www.linkedin.com/in/dhani-singh-b41688436/)
