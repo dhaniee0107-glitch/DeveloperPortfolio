@@ -1,30 +1,32 @@
+# Privacy note: Dhani is the display alias for the workstation account in the owner and group columns.
+
 $ ls -la ~
 total 104
-drwxr-x--- 17 sagar_banik sagar_banik  4096 Nov  7 11:02 .
+drwxr-x--- 17 Dhani Dhani  4096 Nov  7 11:02 .
 drwxr-xr-x  4 root        root         4096 Aug  9 05:17 ..
-drwxr-x---  2 sagar_banik sagar_banik  4096 Aug  9 05:23 .android
--rw-------  1 sagar_banik sagar_banik 12009 Nov  7 12:43 .bash_history
--rw-r--r--  1 sagar_banik sagar_banik   220 Aug  9 03:32 .bash_logout
--rw-r--r--  1 sagar_banik sagar_banik  4075 Sep 21 17:07 .bashrc
-drwxr-x---  8 sagar_banik sagar_banik  4096 Nov  6 16:45 .cache
-drwxr-x---  9 sagar_banik sagar_banik  4096 Oct 29 13:27 .config
-drwxr-xr-x  3 sagar_banik sagar_banik  4096 Sep  4 12:25 .dotnet
--rw-r--r--  1 sagar_banik sagar_banik   218 Nov  7 11:02 .gitconfig
-drwxr-xr-x  5 sagar_banik sagar_banik  4096 Sep 20 11:18 .local
--rw-rw-r--  1 sagar_banik sagar_banik     0 Dec  3 07:56 .motd_shown
-drwxr-xr-x  4 sagar_banik sagar_banik  4096 Sep 20 11:18 .npm
-drwxr-xr-x  8 sagar_banik sagar_banik  4096 Sep 20 11:16 .nvm
--rw-r--r--  1 sagar_banik sagar_banik   351 Sep 21 17:33 .opencode.json
--rw-r--r--  1 sagar_banik sagar_banik   833 Sep 20 11:17 .profile
-drwxr-xr-x  5 sagar_banik sagar_banik  4096 Sep  4 12:21 .vscode-server
--rw-r--r--  1 sagar_banik sagar_banik    26 Sep 20 11:17 .zshrc
-drwxr-xr-x  7 sagar_banik sagar_banik  4096 Oct 29 16:14 Downloads
-drwxr-xr-x  2 sagar_banik sagar_banik  4096 Sep  2 10:02 My_Code
-drwxr-xr-x  2 sagar_banik sagar_banik  4096 Sep 14 05:42 My_Project
-drwxr-xr-x  3 sagar_banik sagar_banik  4096 Sep 20 04:03 Vortex
-drwxr-xr-x  4 sagar_banik sagar_banik  4096 Oct 14 04:16 Web_Dev
-drwxr-xr-x  2 sagar_banik sagar_banik  4096 Oct 29 15:55 cse103_backups
-drwxr-xr-x  4 sagar_banik sagar_banik  4096 Nov  6 15:11 cse103_lab
+drwxr-x---  2 Dhani Dhani  4096 Aug  9 05:23 .android
+-rw-------  1 Dhani Dhani 12009 Nov  7 12:43 .bash_history
+-rw-r--r--  1 Dhani Dhani   220 Aug  9 03:32 .bash_logout
+-rw-r--r--  1 Dhani Dhani  4075 Sep 21 17:07 .bashrc
+drwxr-x---  8 Dhani Dhani  4096 Nov  6 16:45 .cache
+drwxr-x---  9 Dhani Dhani  4096 Oct 29 13:27 .config
+drwxr-xr-x  3 Dhani Dhani  4096 Sep  4 12:25 .dotnet
+-rw-r--r--  1 Dhani Dhani   218 Nov  7 11:02 .gitconfig
+drwxr-xr-x  5 Dhani Dhani  4096 Sep 20 11:18 .local
+-rw-rw-r--  1 Dhani Dhani     0 Dec  3 07:56 .motd_shown
+drwxr-xr-x  4 Dhani Dhani  4096 Sep 20 11:18 .npm
+drwxr-xr-x  8 Dhani Dhani  4096 Sep 20 11:16 .nvm
+-rw-r--r--  1 Dhani Dhani   351 Sep 21 17:33 .opencode.json
+-rw-r--r--  1 Dhani Dhani   833 Sep 20 11:17 .profile
+drwxr-xr-x  5 Dhani Dhani  4096 Sep  4 12:21 .vscode-server
+-rw-r--r--  1 Dhani Dhani    26 Sep 20 11:17 .zshrc
+drwxr-xr-x  7 Dhani Dhani  4096 Oct 29 16:14 Downloads
+drwxr-xr-x  2 Dhani Dhani  4096 Sep  2 10:02 My_Code
+drwxr-xr-x  2 Dhani Dhani  4096 Sep 14 05:42 My_Project
+drwxr-xr-x  3 Dhani Dhani  4096 Sep 20 04:03 Vortex
+drwxr-xr-x  4 Dhani Dhani  4096 Oct 14 04:16 Web_Dev
+drwxr-xr-x  2 Dhani Dhani  4096 Oct 29 15:55 cse103_backups
+drwxr-xr-x  4 Dhani Dhani  4096 Nov  6 15:11 cse103_lab
 $ ps aux | head -10
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
 root           1  7.0  0.2  24184 15540 ?        Ss   11:37   0:00 /sbin/init
