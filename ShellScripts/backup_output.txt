@@ -1,0 +1,5 @@
+$ ./ShellScripts/backup.sh <portfolio-directory>
+Success: backup_2026-12-03_11-41-04.tar.gz (15095 bytes)
+Archive listing passed integrity check.
+Archive size: 15095 bytes
+2026-12-03_11-41-04 SUCCESS backup_2026-12-03_11-41-04.tar.gz (15095 bytes)
