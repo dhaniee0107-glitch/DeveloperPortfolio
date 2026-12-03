@@ -5,7 +5,7 @@ CSE103 Beginner Developer Ecosystem Portfolio by **Dhani Singh**, first-semester
 | Question | Work and evidence |
 |---|---|
 | 1. Linux and binary representation | [System profile and conversions](Linux/system_profile.md) · [Linux command transcript](Linux/commands_output.txt) |
-| 2. Bash automation | [System report script](ShellScripts/sysinfo.sh) · [System report output](ShellScripts/sysinfo_output.txt) · [Backup script](ShellScripts/backup.sh) · [Archive and log verification](ShellScripts/backup_output.txt) |
+| 2. Bash automation | [System report script](ShellScripts/sysinfo.sh) · [System report output](ShellScripts/sysinfo_output.txt) · [Backup script](ShellScripts/backup.sh) · [Archive and log verification](ShellScripts/backup_output.txt) · [Backup output screenshot](Screenshots/backup_demo.png) |
 | 3. GitHub and APIs | [API summary](API/api_summary.md) · [GitHub response](API/github_profile.json) · [Sample posts](API/sample_posts.json) · [Observed output](API/observed_output.txt) · [Python reader](API/read_api.py) |
 | 4. Career portfolio | [Résumé](Portfolio/resume.pdf) · [Learning roadmap](Portfolio/learning_roadmap.md) · [Portfolio website source](index.html) |
 
