@@ -1,0 +1,15 @@
+GitHub profile HTTP 200
+{
+  "name": null,
+  "repos": 8,
+  "followers": 2,
+  "joined": "2026-08-31T18:28:28Z"
+}
+JSONPlaceholder posts HTTP 200
+100
+Missing post HTTP 404
+name: None
+repos: 8
+followers: 2
+joined: 2026-08-31T18:28:28Z
+posts: 100
