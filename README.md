@@ -25,3 +25,5 @@ git log --oneline
 The backup script writes archives and a log to `~/DeveloperPortfolio_Backups/`. It excludes Git metadata.
 
 [GitHub profile](https://github.com/dhaniee0107-glitch) · [LinkedIn profile](https://www.linkedin.com/in/dhani-singh-b41688436/)
+
+[Live portfolio](https://dhaniee0107-glitch.github.io/DeveloperPortfolio/) · [Lab 1 Task Manager screenshot](Screenshots/lab1_task_manager.png)
